@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Solusi Digital Anda</title>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* ==================================
+           TAMBAHAN CSS KOTAK HARGA
+           ================================== */
+        .harga-box {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px dashed #ddd; 
+        }
+        .harga-coret {
+            font-size: 14px;
+            color: #999;
+            text-decoration: line-through;
+            margin-bottom: -5px;
+            display: block;
+        }
+        .harga-asli {
+            font-size: 32px;
+            font-weight: bold;
+            color: #222;
+        }
+        .harga-periode {
+            font-size: 14px;
+            color: #777;
+            font-weight: normal;
+        }
+        .btn-paket {
+            display: block;
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-paket:hover {
+            background-color: #0056b3;
+        }
+        .btn-premium {
+            background-color: #007bff;
+        }
+        .btn-premium:hover {
+            background-color: #0056b3;
+        }
+
+
+       .info-mobile-box {
+    width: 100%;
+    max-width: 900px; /* Sesuaikan dengan total lebar 2 card lo */
+    margin: 30px auto; /* Auto ini yang bikin dia bener-bener di tengah */
+    padding: 15px 25px;
+    background-color:#007bff;
+    border: 1px solid #467fe9;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-mobile-box:hover {
+    transform: translateY(-5px); /* Bikin kotaknya naik 5px pas kena kursor */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08); /* Bayangannya dibikin lebih tebal biar efek melayangnya dapet */
+}
+
+.info-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left; /* Teks dibikin rata kiri biar lebih rapi bacanya */
+}
+
+.info-icon {
+    font-size: 28px; /* Digeedin dikit iconnya */
+}
+
+.info-content p {
+    margin: 0;
+    color:white;
+    font-size: 18px;
+    line-height: 2.5;
+}
+/* Responsif buat di HP */
+    @media (max-width: 768px) {
+    .info-mobile-box {
+        width: 90%;
+        margin: 20px auto;
+    }
+    .info-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+    }
+
+        /* ==================================
+           CSS Reset & Dasar (BAWAAN LAMA)
+           ================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Navbar */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #007bff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            padding: 150px 10% 100px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn {
+            background-color: #ffc107;
+            color: #333;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #e0a800;
+        }
+
+        /* Section Container */
+        .section {
+            padding: 80px 10%;
+            max-width: 1200px;
+            margin: auto;
+            text-align: center;
+        }
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #222;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+
+        
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian Navigasi Atas -->
+    <header>
+        <nav>
+            <div class="logo">LAKU KASIR</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="layanan.html">fitur unggulan</a></li>
+                <li><a href="kontak.html">Cara Beli</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Bagian Hero (Sambutan) -->
+    <section id="home" class="hero">
+        <h1>Transformasi Digital Toko Anda</h1>
+        <p>di era digital efesiensi dan akurasi adalah kunci untuk kesehatan keuangan.
+            wujudkan kemajuan Bisnis anda berasama laku kasir.
+            </p>
+        <a href="#contact" class="btn">lihat produk</a>
+    </section>
+
+    <!-- Bagian Tentang Kami -->
+    <section id="about" class="section">
+        <h2>Tentang LAKU KASIR</h2>
+        <p>Kami menyediakan perangkat lunak yang cepat, aman, dan mudah digunakan.
+            untuk membantu efesiensi dalam melakukan transaksi.
+             dan juga mengurangi kesalahan dalam proses transaksi.
+            dan apliaksi ini sejak awal memang di rancang untuk usaha sembako bagi ritel semi grosir atau grosir.</p>
+    </section>
+
+    <!-- Bagian Layanan -->
+    <section id="services" class="section">
+        <h2>produk yang tersedia</h2>
+        <div class="services-grid">
+            
+            <!-- KOTAK 1: SINGLE KASIR -->
+            <div class="service-card">
+                <h3>single kasir</h3>
+                <p>hanya bisa di akses 1 kasir dan cocok untuk
+                     usaha ritel karena lebih simple untuk perawatan dan juga 
+                     penggunaan.</p>
+                
+                <!-- Harga Single Kasir -->
+                <div class="harga-box">
+                    <span class="harga-coret">Rp 500.000</span>
+                    <div class="harga-asli">
+                        <span style="font-size: 30px;">Rp</span> 250.0000 <span class="harga-periode"></span>
+                    </div>
+                    <a href="https://wa.me/6281286833670?text=Halo%20admin%20LAKU%20KASIR,%20saya%20mau%20beli%20paket%20Single%20Kasir%20(Rp%20250.000)." target="_blank" class="btn-paket">Pilih Paket</a>
+                </div>
+            </div>
+
+            <!-- KOTAK 2: MULTI KASIR -->
+            
+            <!-- Banner Info Mobile Apps -->
+
+</div>
+
+<div class="info-mobile-box">
+    <div class="info-content">
+        <span class="info-icon">🕣</span>
+        <p><strong>Informasi:</strong> Mohon maaf, untuk aplikasi versi <strong>Mobile / Android</strong> saat ini masih dalam tahap pengembangan.
+        
+        
+        dan untuk sekarang baru tersedia versi windows pc/laptop</p>
+        
+    </div>
+
+
+        </div>
+    </section>
+
+    <!-- Bagian Kontak / Footer -->
+    <footer id="contact">
+        <h3>hubugi kami untuk info lebih detail </h3>
+        <p>Email: hello@technova.com | WhatsApp: 0812-3456-7890</p>
+        <p style="margin-top: 20px; font-size: 14px; color: #aaa;">&copy; 2026 laku kasir All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami | LAKU KASIR</title>
+    <style>
+        /* CSS Dasar & Navbar */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { line-height: 1.6; color: #333; padding-top: 80px; background-color: #ffffff; }
+        
+        header { background-color: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; max-width: 1200px; margin: auto; }
+        .logo { font-size: 24px; font-weight: bold; color: #007bff; text-align: center; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav ul li a { text-decoration: none; color: #555; font-weight: 500; }
+        nav ul li a:hover { color: #007bff; }
+
+        /* CSS Halaman Tentang */
+        .page-content { padding: 40px 5%; max-width: 1100px; margin: auto; min-height: calc(100vh - 200px); }
+        .about-wrapper { display: flex; align-items: center; gap: 40px; margin-top: 20px; }
+        .about-text { flex: 1.2; text-align: left; }
+        
+        /* FIX AREA GAMBAR BIAR PROPORSIONAL */
+        .about-image { flex: 1; display: flex; justify-content: center; align-items: center; }
+        .about-image img { 
+            width: 100%; 
+            max-width: 450px; /* Ukuran gambar dibikin pas & proporsional */
+            height: auto; 
+            border-radius: 12px; 
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.08)); 
+        }
+
+        .quote-box { border-left: 5px solid #007bff; background-color: #f8f9fa; padding: 15px 20px; margin: 20px 0; font-style: italic; color: #444; border-radius: 0 8px 8px 0; }
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            width: 100%;
+        }
+
+        /* RESPONSIF HP */
+        @media (max-width: 768px) {
+            nav { 
+                flex-direction: column; 
+                gap: 15px; 
+                padding: 15px 5%; 
+            }
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            body { 
+                padding-top: 140px; 
+            }
+            .about-wrapper { 
+                flex-direction: column-reverse; /* Di HP gambar di atas, teks di bawah */
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LAKU KASIR</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html" style="color:#007bff; font-weight: bold;">Tentang Kami</a></li>
+                <li><a href="layanan.html">Fitur Unggulan</a></li>
+                <li><a href="kontak.html">Cara Beli</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-content">
+        <div class="about-wrapper">
+            <div class="about-text">
+                <h1 style="border-bottom: none; color: #007bff; padding-bottom: 0; margin-bottom: 10px;">Cerita di Balik LAKU KASIR</h1>
+                <h3 style="color: #555; margin-bottom: 25px;">Dibuat berdasarkan tantangan nyata.</h3>
+                <p>LAKU KASIR lahir bukan dari ruangan kantor perusahaan teknologi yang mewah, melainkan berawal dari balik meja kasir toko retail yang sibuk. Kami memahami bahwa kecepatan, akurasi, dan kemudahan sangat dibutuhkan, dan kami datang membawa hal itu.</p>
+                
+                <div class="quote-box">"Itulah alasan utama kenapa LAKU KASIR didesain dengan sangat simpel, cepat, dan to the point."</div>
+                
+                <p>Setiap tombol dan fitur yang ada di aplikasi ini dibuat berdasarkan pengalaman dan tantangan real di lapangan. Untuk itu rasakan kemudahan yang bisa Anda dapatkan dengan LAKU KASIR.</p>
+            </div>
+            
+            <div class="about-image">
+                <img src="laku.png" alt="LAKU KASIR">
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <h3>Hubungi Kami Untuk Info Lebih Detail</h3>
+        <p style="margin-top: 5px;">Email: hello@technova.com | WhatsApp: 0812-3456-7890</p>
+        <p style="margin-top: 15px; font-size: 14px; color: #aaa;">&copy; 2026 LAKU KASIR. All rights reserved.</p>
+    </footer>
+</body>
+</html>

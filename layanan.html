@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan | LAKU KASIR</title>
+    <style>
+        /* CSS Dasar & Navbar */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { line-height: 1.6; color: #333; padding-top: 80px; }
+        
+        header { background-color: #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; max-width: 1200px; margin: auto; }
+        .logo { font-size: 24px; font-weight: bold; color: #007bff; text-align: center; }
+        nav ul { list-style: none; display: flex; gap: 20px; }
+        nav ul li a { text-decoration: none; color: #555; font-weight: 500; }
+        nav ul li a:hover { color: #007bff; }
+
+        /* CSS Halaman Layanan */
+        .page-content { padding: 60px 5%; max-width: 1100px; margin: auto; text-align: center; }
+        .page-content h1 { color: #007bff; margin-bottom: 10px; font-size: 32px; }
+        .page-content > p { color: #555; margin-bottom: 40px; font-size: 18px; }
+        
+        /* Grid Kotak Fitur */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: #f9f9f9;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+         footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* Responsif HP */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; gap: 15px; padding: 15px 5%; }
+            nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+            body { padding-top: 140px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">LAKU KASIR</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <!-- Di halaman ini, menu layanan dibikin nyala biru -->
+                <li><a href="layanan.html" style="color:#007bff;">fitur unggulan</a></li>
+                <li><a href="kontak.html">Cara Beli</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-content">
+        <h1>Fitur Andalan LAKU KASIR</h1>
+        <p>Didesain khusus untuk mempercepat operasional dan mengamankan aset toko Anda.</p>
+        
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">⚡</div>
+                <h3>Transaksi  Cepat</h3>
+                <p>Tinggalkan cara manual. 
+                    Dukung scan barcode, pencarian instan,
+                     dan berbagai pembayaran.</p>
+            </div>
+            
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">📦</div>
+                <h3>Kontrol Stok Akurat</h3>
+                <p>
+                     Sistem otomatis memotong stok saat barang terjual 
+                     dan memberi notif saat barang mau habis.</p>
+            </div>
+            
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">📊</div>
+                <h3>Laporan usaha</h3>
+                <p>Pantau omzet harian, laba, dan produk terlaris secara real-time. 
+                    buat pembukuan usaha lebih mudah dan cepat .</p>
+            </div>
+
+
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">❌</div>
+                <h3>Hindari Basi</h3>
+                <p>tetapkan masa exp dan set berapa hari sistem mengingatkan sebelum produk itu 
+                    benar benar basi.</p>
+            </div>
+
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">🔂</div>
+                <h3>Multi Harga</h3>
+                <p>jika  1 produk memiliki beberapa harga,jangan khawatir kami punya fitur konversi
+                    untuk itu.</p>
+            </div>
+
+
+            <div class="service-card">
+                <div style="font-size: 50px; margin-bottom: 20px;">📘</div>
+                <h3>Catatan Piutang</h3>
+                <p>ga perlu pusing buka buku buat catat hutang pelanggan,sekarang kamu bisa catat langsung  di laku kasir</p>
+            </div>
+
+        </div>
+    </div>
+
+
+
+        <footer id="contact">
+        <h3>hubugi kami untuk info lebih detail </h3>
+        <p>Email: hello@technova.com | WhatsApp: 0812-3456-7890</p>
+        <p style="margin-top: 20px; font-size: 14px; color: #aaa;">&copy; 2026 laku kasir. All rights reserved.</p>
+    </footer>
+</body>
+</html>
